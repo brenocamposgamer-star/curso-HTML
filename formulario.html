@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Formulário</h1>
+
+
+    <form action="#" method="post">
+        <!--LEGENDA PARA NOME-->
+        <label for="campo_nome">Nome:</label>
+
+        <!--CAMPO INPUT DO TYPE TEXT-->
+        <input name="nome" id="campo_nome" placeholder="Digite seu nome aqui" type="text" required>
+
+        <br><br>
+        <!--LEGENDA PARA EMAIL-->
+        <label for="campo_email">Email:</label>
+        <!--CAMPO INPUT DO TYPE EMAIL-->
+        <input name="email" id="campo_email" placeholder="Digite seu email aqui" type="email" required>
+
+        <br><br>
+
+        <!--LEGENDA PARA SENHA-->
+        <label for="campo_senha">Senha:</label>
+        <!--CAMPO INPUT DO TYPE PASSWORD-->
+        <input name="senha" id="campo_senha" placeholder="Digite sua senha aqui" type="password" required>
+
+        <br><br>
+
+        <!--CAMPO INPUT DO TYPE RADIO-->
+        <h2>Animal de estimação</h2>
+        <input type="radio" name="animal" value="Cachorro" id="dog">
+        <label for="dog">Cachorro</label>
+
+        <br><br>
+
+        <!--CAMPO INPUT DO TYPE RADIO-->
+        <input type="radio" name="animal" value="Gato" id="cat">
+        <label for="cat">Gato</label>
+
+        <br><br>
+
+        <!--CAMPO INPUT DO TYPE RADIO-->
+        <input type="radio" name="animal" value="Passarinho" id="bird">
+        <label for="bird">Passarinho</label>
+
+        <br><br>
+
+        <!--CAMPO INPUT DO TYPE CHECKBOX-->
+        <h2>O que Você tem em Casa?</h2>
+        <input type="checkbox" name="itens" value="TV" id="item1">
+        <label for="item1">TV</label>
+
+        <!--CAMPO INPUT DO TYPE CHECKBOX-->
+        <input type="checkbox" name="itens" value="Geladeira" id="item2">
+        <label for="item2">Geladeira</label>
+
+        <!--CAMPO INPUT DO TYPE CHECKBOX-->
+        <input type="checkbox" name="itens" value="Fogão" id="item3">
+        <label for="item3">Fogão</label>
+
+        <!--CAMPO INPUT DO TYPE CHECKBOX-->
+        <input type="checkbox" name="itens" value="PC" id="item4">
+        <label for="item4">PC</label>
+
+        <!--CAMPO INPUT DO TYPE CHECKBOX-->
+        <input type="checkbox" name="itens" value="Notebook" id="item5">
+        <label for="item5">Notebook</label>
+
+        <br><br>
+
+        <h2>Escolha uma Cor</h2>
+
+        <!--CAMPO SELECT-->
+        <select required name="cores">
+            <option selected disabled value="">Selecione uma cor</option>
+            <option value="vermelho">vermelho</option>
+            <option value="verde">verde</option>
+            <option value="amarelo">amarelo</option>
+            <option value="azul">azul</option>
+        </select>
+
+        <br><br>
+
+        <h2>Digite sua mensagem:</h2>
+        <br>
+
+        <!--CAMPO DE TEXTAREA-->
+        <textarea required placeholder="Digite aqui sua mensagem" cols="55" rows="15" name="mensagem"></textarea>
+
+        <br><br>
+
+        <!--CAMPO INPUT DO TYPE SUBMIT-->
+        <input type="submit" value="Enviar Formulário"><br><br>
+
+
+        <hr>
+    </form>
+    <br><br>
+    <!--CAMPO HREF PARA ACESSAR OUTRA PAGINA-->
+    <a href="index.html"> voltar para principal</a>
+</body>
+
+</html>
